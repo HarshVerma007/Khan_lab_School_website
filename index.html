@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Khan Lab School</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="navbar">
+  
+  <!-- LEFT: Logo -->
+  <div class="logo">
+    <img src="assets/logo.svg" alt="Khan Academy Logo" />
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="nav-right">
+
+    <!-- Top Links -->
+    <div class="top-links">
+      <a href="#">Learn More</a>
+      <a href="#">Visit Us</a>
+      <a href="#">Apply</a>
+      <a href="#">ParentSquare</a>
+      <span class="search-icon">🔍</span>
+    </div>
+
+    <br>
+    <!-- Main Navigation -->
+    <nav class="main-nav">
+      <a href="#">About</a>
+      <a href="#">Admissions</a>
+      <a href="#">Academics</a>
+      <a href="#">Student Life</a>
+      <a href="#">Community</a>
+      <a href="#">News</a>
+      <a href="#">Giving</a>
+    </nav>
+
+  </div>
+
+</header>
+
+<!-- Slide Overlay -->
+<div class="slide-overlay">
+  <div class="slide-container">
+    <!-- Left Arrow -->
+    <button class="arrow-btn left-arrow" onclick="slideLeft()">❮</button>
+
+    <!-- Images Wrapper -->
+    <div class="slides-wrapper">
+      <div class="slides-track" id="slidesTrack">
+        <img src="assets/images/img1.png" alt="Image 1" class="slide-img">
+        <!-- <img src="assets/images/img2.png" alt="Image 2" class="slide-img"> -->
+        <img src="assets/images/img3.jpg" alt="Image 3" class="slide-img">
+        <img src="assets/images/img4.png" alt="Image 4" class="slide-img">
+        <img src="assets/images/img5.png" alt="Image 5" class="slide-img">
+        <img src="assets/images/img6.jpg" alt="Image 6" class="slide-img">
+        <!-- <img src="assets/images/img7.jpg" alt="Image 7" class="slide-img"> -->
+      </div>
+    </div>
+
+    <!-- Right Arrow -->
+    <button class="arrow-btn right-arrow" onclick="slideRight()">❯</button>
+  </div>
+
+  <!-- 4 Containers Below Slider -->
+  <div class="containers-section">
+    <div class="container-box">
+      <div class="icon-placeholder">
+        <img src="assets/icons/school.svg" alt="Visit" class="icon">
+      </div>
+      <h3>Visit</h3>
+    </div>
+    
+    <div class="container-box">
+      <div class="icon-placeholder">
+        <img src="assets/icons/network.svg" alt="Learn More" class="icon">
+      </div>
+      <h3>Learn More</h3>
+    </div>
+    
+    <div class="container-box">
+      <div class="icon-placeholder">
+        <img src="assets/icons/resume.svg" alt="Apply" class="icon">
+      </div>
+      <h3>Apply</h3>
+    </div>
+    
+    <div class="container-box">
+      <div class="icon-placeholder">
+        <img src="assets/icons/Group_3253.svg" alt="Giving" class="icon">
+      </div>
+      <h3>Giving</h3>
+    </div>
+  </div>
+</div>
+
+<!-- About Section -->
+<section class="about-section">
+  <div class="about-container">
+    <!-- Left Side: Badge & Text -->
+    <div class="about-left">
+      <div class="badge-placeholder">
+        <img src="assets/images/badge_logo.png" alt="Badge" class="badge-img">
+      </div>
+      
+      <div class="about-text">
+        <p>Khan Lab School is an independent TK-12 school based in the heart of Silicon Valley. We believe in the development of caring and trusting relationships, meaningful mastery-based learning, a culture where students and teachers learn from one another, and the smart use of time, space, and technology.</p>
+      </div>
+      
+      <div class="about-buttons">
+        <button class="btn btn-primary">LEARN MORE</button>
+      </div>
+      
+      <div class="about-newsletter">
+        <p>Explore recent highlights, student stories, and school updates in the Insider newsletter.</p>
+      </div>
+
+      <button class="btn btn-secondary">READ</button>
+    </div>
+
+    <!-- Right Side: Images -->
+    <div class="about-right">
+      <!-- Main Image -->
+      <div class="main-image-placeholder">
+        <img src="assets/images/cottage1.jpg" alt="Main Image" class="main-image">
+      </div>
+      
+      <!-- Grid of 3 Images -->
+      <div class="images-grid">
+        <div class="grid-image large-image">
+          <img src="assets/images/cottage2.png" alt="Grid Image 1">
+        </div>
+        <div class="grid-image small-image">
+          <img src="assets/images/cottage3.jpg" alt="Grid Image 2">
+        </div>
+        <div class="grid-image small-image">
+          <img src="assets/images/cottage4.jpg" alt="Grid Image 3">
+        </div>
+  
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- What Sets Us Apart Section -->
+<section class="sets-apart-section">
+  <div class="sets-apart-container">
+    <h2 class="section-title">What Sets Us Apart?</h2>
+    
+    <!-- Card 1: Learner-Centered -->
+    <div class="sets-apart-card">
+      <div class="card-content">
+        <h3 class="card-title">Learner-Centered</h3>
+        <p class="card-text">At the heart of a student-centered paradigm, we radically adjust our practices, assessments, and learning environments to honor and celebrate the unique ways in which each of our students learns, thinks, and experiences the world.</p>
+        <button class="btn btn-primary">LEARN MORE</button>
+      </div>
+      <div class="card-image">
+        <img src="assets/images/setpartimg1.jpg" alt="Learner-Centered">
+      </div>
+    </div>
+
+    <!-- Card 2: Active Learning -->
+    <div class="sets-apart-card card-reverse">
+      <div class="card-content">
+        <h3 class="card-title">Active Learning</h3>
+        <p class="card-text">In a hands-on experiential learning tradition, students are in ongoing relationship with new ideas and concepts they are intended to gain insight into through inquiry-based teaching and learning. Students and teachers deeply consider problems, reflecting and collaborating around sophisticated content and creative work.</p>
+        <button class="btn btn-primary">LEARN MORE</button>
+      </div>
+      <div class="card-image">
+        <img src="assets/images/setpartimg2.png" alt="Active Learning">
+      </div>
+    </div>
+
+    <!-- Card 3: Flexible & Accelerated Pacing -->
+    <div class="sets-apart-card">
+      <div class="card-content">
+        <h3 class="card-title">Flexible & Accelerated Pacing</h3>
+        <p class="card-text">Review if able and if and others think deep learning is the goal to our school, our practices honor both the extraordinary diversity of our students to leverage an accelerated trajectory with pace that is right for them.</p>
+        <button class="btn btn-primary">LEARN MORE</button>
+      </div>
+      <div class="card-image">
+        <img src="assets/images/setpartimg3.jpg" alt="Flexible & Accelerated Pacing">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- College Acceptances Section -->
+<section class="college-acceptances-section">
+  <div class="college-acceptances-container">
+    <!-- Title -->
+    <h2 class="acceptances-title">College Acceptances at Khan Lab School</h2>
+    
+    <!-- College Logos -->
+    <div class="college-logos">
+      <button class="logo-arrow logo-left-arrow" onclick="scrollLogosLeft()">◀</button>
+      
+      <div class="logos-container">
+        <div class="logos-wrapper" id="logosWrapper">
+          <img src="assets/images/logo1.png" alt="University of Chicago" class="college-logo">
+          <img src="assets/images/logo2.png" alt="MIT" class="college-logo">
+          <img src="assets/images/logo3.png" alt="Stanford University" class="college-logo">
+          <img src="assets/images/logo4.jpg" alt="UC Berkeley" class="college-logo">
+          <img src="assets/images/logo5.png" alt="Harvard" class="college-logo">
+          <img src="assets/images/logo6.png" alt="Harvard" class="college-logo">
+          <img src="assets/images/logo7.png" alt="Harvard" class="college-logo">
+          <img src="assets/images/logo8.png" alt="Harvard" class="college-logo">
+          <img src="assets/images/logo9.png" alt="Harvard" class="college-logo">
+          <img src="assets/images/logo10.png" alt="Harvard" class="college-logo">
+        </div>
+      </div>
+      
+      <button class="logo-arrow logo-right-arrow" onclick="scrollLogosRight()">▶</button>
+    </div>
+    
+    <!-- View Full List Button -->
+    <div class="acceptances-button-container">
+      <button class="btn btn-outline">VIEW A FULL LIST OF OUR ENROLLMENTS</button>
+    </div>
+  </div>
+</section>
+
+<!-- Admissions Section -->
+<section class="admissions-section">
+  <div class="admissions-container">
+    <!-- Title -->
+    <h2 class="admissions-title">Accepting applications for the 2026-27 School Year</h2>
+    
+    <!-- Learn More Button -->
+    <div class="admissions-button">
+      <button class="btn btn-primary">LEARN MORE</button>
+    </div>
+    
+    <!-- Description Text -->
+    <div class="admissions-text">
+      <p>Khan Lab School(KLS) is an independent TK-12 coeducation school based in the heart of Silicon Valley. We focus on creating an environment where curiosity thrives, mastery matters, and students actively design their own learning path.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-main">
+    <div class="footer-container">
+      <!-- Column 1: Middle & Upper School -->
+      <div class="footer-column">
+        <h4>MIDDLE & UPPER SCHOOL</h4>
+        <p class="school-grade">(Grades 6-12)</p>
+        <p class="school-address">1200 Villa Street</p>
+        <p class="school-address">Mountain View, CA 94041</p>
+        <p class="school-phone">650-489-0071</p>
+      </div>
+
+      <!-- Column 2: Lower School -->
+      <div class="footer-column">
+        <h4>LOWER SCHOOL</h4>
+        <p class="school-grade">(Grades TK-5)</p>
+        <p class="school-address">3233 Cowper Street</p>
+        <p class="school-address">Palo Alto, CA 94306</p>
+        <p class="school-phone">650-489-0071</p>
+      </div>
+
+      <!-- Column 3: Affiliated Programs -->
+      <div class="footer-column">
+        <h4>AFFILIATED PROGRAMS</h4>
+        <ul class="footer-links">
+          <li><a href="#">KLSWichita.org</a></li>
+          <li><a href="#">Khanacademy.org</a></li>
+          <li><a href="#">Khan Schools Network</a></li>
+          <li><a href="#">Schoolhouseworld</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Accreditation & Memberships -->
+      <div class="footer-column">
+        <h4>ACCREDITATION & MEMBERSHIPS</h4>
+        <div class="accreditation-logos">
+          <img src="assets/images/footerlogo1.png" alt="Cognia">
+          <img src="assets/images/footerlogo2.png" alt="NAIS">
+          <img src="assets/images/footerlogo3.png" alt="OWAC">
+          <img src="assets/images/footerlogo4.png" alt="PESIS">
+        </div>
+      </div>
+
+      <!-- Column 5: Social Media -->
+      <div class="footer-column">
+        <h4>Like. Follow. Friend.</h4>
+        <p class="social-handle">@khanlabschool</p>
+        <div class="social-icons">
+          <a href="#" class="social-icon">f</a>
+          <a href="#" class="social-icon">📷</a>
+          <a href="#" class="social-icon">in</a>
+          <a href="#" class="social-icon">▶</a>
+          <a href="#" class="social-icon">🎵</a>
+          <a href="#" class="social-icon">𝕏</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Bottom: Copyright -->
+  <div class="footer-bottom">
+    <p>&copy; Copyright 2026 Khan Lab School | <a href="#">Privacy</a> | <a href="#">Cookie Policy</a> | <a href="#">Terms of Use</a></p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
